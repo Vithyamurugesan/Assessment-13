@@ -1,0 +1,29 @@
+{
+  "name": "vithya-k-m-assessment-13",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "smoke": "cucumber-js src/test/Features --tags @smoke",
+    "regression": "cucumber-js src/test/Features --tags @regression",
+    "posttest": "npx ts-node src/helper/report.ts"
+    
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "crossenv": "^0.0.2-security",
+    "csv-parse": "^7.0.1",
+    "dotenv": "^17.4.2",
+    "multiple-cucumber-html-reporter": "^3.10.0",
+    "ts-node": "^10.9.2"
+  }
+}
