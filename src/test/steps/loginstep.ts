@@ -5,7 +5,7 @@ import { getEnv } from "../../utils/envReader";
 getEnv();
 
 Given("the user is on the demowebshop login page", async function (this: CustomWorld) {
-    await this.loginPage.launch(process.env.LOGIN_URL as string);
+    await this.loginPage.launch(process.env.LOGIN_URL!);
 });
 
 When("the user enter the username {string}", async function (this: CustomWorld, username: string) {

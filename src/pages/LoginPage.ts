@@ -14,7 +14,7 @@ export class LoginPage {
         this.password = this.page.locator("#Password");
         this.loginButton = this.page.locator("input.login-button");
         this.errorMessage = this.page.locator(".message-error");
-        this.logoutlink = this.page.getByRole("link", { name: "Log out" });
+        this.logoutlink = this.page.getByRole("link", {name:"Log out" });
     }
 
     async launch(url: string) {
